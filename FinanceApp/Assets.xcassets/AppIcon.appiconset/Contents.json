@@ -1,6 +1,7 @@
 {
   "images" : [
     {
+      "filename" : "Group 72.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
@@ -12,6 +13,7 @@
           "value" : "dark"
         }
       ],
+      "filename" : "Group 73.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
@@ -23,6 +25,7 @@
           "value" : "tinted"
         }
       ],
+      "filename" : "Group 74.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
