@@ -1,17 +1,17 @@
 {
   "images" : [
     {
-      "filename" : "arrow.svg",
+      "filename" : "Назад календарь.svg",
       "idiom" : "universal",
       "scale" : "1x"
     },
     {
-      "filename" : "arrow 1.svg",
+      "filename" : "Назад календарь 1.svg",
       "idiom" : "universal",
       "scale" : "2x"
     },
     {
-      "filename" : "arrow 2.svg",
+      "filename" : "Назад календарь 2.svg",
       "idiom" : "universal",
       "scale" : "3x"
     }
